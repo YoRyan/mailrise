@@ -22,7 +22,7 @@ DEFAULT_ASSET = AppriseAsset(
         NotifyType.WARNING: '#99972e',
         NotifyType.FAILURE: '#993a2e'
     },
-    theme=None,
+    theme='',
     default_extension='.png',
     image_url_mask='https://raw.githubusercontent.com/YoRyan/mailrise/main/'
                    'src/mailrise/asset/mailrise-{TYPE}-{XY}{EXTENSION}',
